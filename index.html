@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" style="height: 100%">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Vite App</title>
+    <style>
+      body {
+        height: 100vh;
+        width: 100vw;                      
+        margin: 0;
+        padding: 0;
+        display:flex;
+        flex-direction: column;
+        height: 100vh;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="bg-red-700 p-4">
+      <div style="display: flex; align-items: center">
+        <img class="h-20" src="./assets/Logotipo.bmp" alt="logo da winwork2u" />
+        <h1
+          style="
+            color: black;
+            font-size: 12px;
+            text-align: start;
+            font-weight:bold;
+            font-style: italic
+          "
+        >
+           Fatores Rock - Organização de Eventos
+        </h1>
+      </div>
+      <p style="font-size: x-small; font-weight: bold;">*   Tel: 922092456</p>
+      <p
+        style="
+          color: rgb(214, 226, 43);
+          font-size: 35px;
+          font-weight: 400;
+          text-align: center;
+        "
+      >
+        EstícioSol da VeraPrima - festival
+      </p>
+      <p style="text-align: center; font-size: 20px">hip-hop + indie-rock</p> 
+      <p style="text-align: center; font-size: 30px">22.30 - TLX  /// 23.30 - BONZAI </p>
+    
+      
+    </header>
+
+    <main class="p-4 flex flex-col" style="flex:1;">
+      <section id="container-escolha-assentos" class="flex justify-around py-8">
+        <section id="escolher-assentos" class="flex">
+          <ul class="mr-3">
+            <li
+              id="1"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              1
+            </li>
+            <li
+              id="2"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              2
+            </li>
+            <li
+              id="3"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              3
+            </li>
+            <li
+              id="4"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              4
+            </li>
+            <li
+              id="5"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              5
+            </li>
+            <li
+              id="6"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              6
+            </li>
+            <li
+              id="7"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              7
+            </li>
+            <li
+              id="8"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              8
+            </li>
+          </ul>
+          <ul class="mr-6">
+            <li
+              id="9"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              9
+            </li>
+            <li
+              id="10"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              10
+            </li>
+            <li
+              id="11"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              11
+            </li>
+            <li
+              id="12"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              12
+            </li>
+            <li
+              id="13"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              13
+            </li>
+            <li
+              id="14"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              14
+            </li>
+            <li
+              id="15"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              15
+            </li>
+            <li
+              id="16"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              16
+            </li>
+          </ul>
+          
+          <ul class="mr-3">
+            <li
+              id="17"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              17
+            </li>
+            <li
+              id="18"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              18
+            </li>
+            <li
+              id="19"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              19
+            </li>
+            <li
+              id="20"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              20
+            </li>
+            <li
+              id="21"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              21
+            </li>
+            <li
+              id="22"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              22
+            </li>
+            <li
+              id="23"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              23
+            </li>
+            <li
+              id="24"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              24
+            </li>
+          </ul>
+          <ul class="mr-3">
+            <li
+              id="25"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              25
+            </li>
+            <li
+              id="26"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              26
+            </li>
+            <li
+              id="27"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              27
+            </li>
+            <li
+              id="28"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              28
+            </li>
+            <li
+              id="29"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              29
+            </li>
+            <li
+              id="30"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              30
+            </li>
+            <li
+              id="31"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              31
+            </li>
+            <li
+              id="32"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              32
+            </li>
+          </ul>
+          <ul class="mr-3">
+            <li
+              id="1"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              33
+            </li>
+            <li
+              id="33"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              34
+            </li>
+            <li
+              id="34"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              35
+            </li>
+            <li
+              id="35"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              36
+            </li>
+            <li
+              id="36"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              37
+            </li>
+            <li
+              id="37"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              38
+            </li>
+            <li
+              id="38"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              39
+            </li>
+            <li
+              id="39"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              40
+            </li>
+          </ul>
+          <ul class="mr-3">
+            <li
+              id="40"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              41
+            </li>
+            <li
+              id="41"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              42
+            </li>
+            <li
+              id="42"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              43
+            </li>
+            <li
+              id="43"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              44
+            </li>
+            <li
+              id="44"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              45
+            </li>
+            <li
+              id="45"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              46
+            </li>
+            <li
+              id="46"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              47
+            </li>
+            <li
+              id="47"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              48
+            </li>
+          </ul>
+          
+          <ul class="mr-3">
+            <li
+              id="48"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              49
+            </li>
+            <li
+              id="49"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              50
+            </li>
+            <li
+              id="50"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              51
+            </li>
+            <li
+              id="51"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              52
+            </li>
+            <li
+              id="52"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              53
+            </li>
+            <li
+              id="54"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              55
+            </li>
+            <li
+              id="56"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              57
+            </li>
+            <li
+              id="57"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              58
+            </li>
+          </ul>
+          <ul class="mr-3">
+            <li
+              id="58"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              59
+            </li>
+            <li
+              id="59"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              60
+            </li>
+            <li
+              id="60"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              61
+            </li>
+            <li
+              id="61"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              62
+            </li>
+            <li
+              id="62"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              63
+            </li>
+            <li
+              id="63"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              64
+            </li>
+            <li
+              id="64"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              65
+            </li>
+            <li
+              id="65"
+              onclick="selecionarCadeira(this)"
+              class="bg-red-800 w-8 h-6 mb-2 text-center font-bold rounded-t-lg hover:scale-125"
+            >
+              66
+            </li>
+          </ul>
+        </section>
+        <div id="container-preco-compra">
+          <p>Total de Compras:</p>
+          <p id="valor-total-compra" class="font-bold text-xl">€: 0</p>
+        </div>
+      </section>
+      <button id="finalizar-compra" class="bg-red-400 hover:bg-red-700 p-3 rounded-lg mt-5" onclick="finalizarCompra()">Finalizar Compra</button>
+    </main>
+    <footer class="bg-blue-950 p-1.5">
+      <div style="display: flex; align-items:flex-start;">
+        <img class="h-12" src="./assets/ms-icon-70x70.png" alt="logotipo winwork2u" />
+        <div>
+          <p style="font-size: x-small;">winwork2u</p>
+          <p style="font-size: x-small;">tel: 912092464</p>
+          <p style="font-size: x-small;">winwork2u@outlook.pt</p>
+        </div>
+      </div>
+    </footer>
+    <script src="./main.js"></script>
+  </body>
+</html>
